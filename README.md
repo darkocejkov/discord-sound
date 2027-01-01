@@ -2,6 +2,10 @@
 
 `dist\DiscordSoundboard.plugin.js` is the soundboard plugin. It opens a separate Discord-managed window with a square pad grid and a bank of sounds from your current **voice server**.
 
+![Demo soundboard with a grid of sound pads, shortcuts, and a server sound bank](assets/screenshot.png)
+
+*Demo rendered with fictional server and sound data.*
+
 ## Install
 
 1. Disable the temporary **DiscordSoundTest** and **DiscordSoundRecon** plugins.
